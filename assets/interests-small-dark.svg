@@ -1,24 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 180" width="450" height="180" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 278" width="450" height="278" role="img" font-family="Arial, Helvetica, sans-serif">
 <title>Operating systems and virtual machines</title>
-<rect x=".5" y=".5" width="449" height="179" rx="12" fill="#191c1e" stroke="#484b49"/>
-<g transform="translate(-96.25 -6) scale(1.25)">
-<path d="M103 53v3l18 9.0 18 -9.0v-3" fill="#3d4241" stroke="#f2efe6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M121 62.0v3" fill="none" stroke="#f2efe6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M103 53l18 -9.0 18 9.0 -18 9.0Z" fill="#191c1e" stroke="#f2efe6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M103 46v3l18 9.0 18 -9.0v-3" fill="#3d4241" stroke="#f2efe6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M121 55.0v3" fill="none" stroke="#f2efe6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M103 46l18 -9.0 18 9.0 -18 9.0Z" fill="#191c1e" stroke="#f2efe6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M103 39v3l18 9.0 18 -9.0v-3" fill="#3d4241" stroke="#f3a16c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M121 48.0v3" fill="none" stroke="#f3a16c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M103 39l18 -9.0 18 9.0 -18 9.0Z" fill="#623f2e" stroke="#f3a16c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="158" y="55" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#f2efe6" font-weight="600" letter-spacing="-0.6">Operating systems</text>
-</g>
-<path d="M32 90H418" fill="none" stroke="#484b49" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(-672.5 74) scale(1.25)">
-<path d="M564 37v20l18 9.0 18 -9.0v-20" fill="#623f2e" stroke="#f2efe6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M582 46.0v20" fill="none" stroke="#f2efe6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M564 37l18 -9.0 18 9.0 -18 9.0Z" fill="#191c1e" stroke="#f2efe6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M573 33l18 9v20" fill="none" stroke="#f3a16c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="619" y="55" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#f2efe6" font-weight="600" letter-spacing="-0.6">Virtual machines</text>
-</g>
+<rect x=".5" y=".5" width="449" height="277" rx="12" fill="#191c1e" stroke="#484b49"/>
+<path d="M28 139H422" stroke="#484b49"/>
+<text x="28" y="46" font-size="23" fill="#f2efe6" font-weight="600" letter-spacing="-0.5">Operating systems</text>
+<text x="28" y="82" font-size="18" fill="#bdc1bc" font-weight="400" letter-spacing="0">Physical page allocation, address translation</text>
+<text x="28" y="108" font-size="18" fill="#bdc1bc" font-weight="400" letter-spacing="0">and memory protection.</text>
+<text x="28" y="185" font-size="23" fill="#f2efe6" font-weight="600" letter-spacing="-0.5">Virtual machines</text>
+<text x="28" y="221" font-size="18" fill="#bdc1bc" font-weight="400" letter-spacing="0">Instruction decoding, register state and</text>
+<text x="28" y="247" font-size="18" fill="#bdc1bc" font-weight="400" letter-spacing="0">bytecode interpretation.</text>
 </svg>

@@ -2,7 +2,7 @@
 <title>Yukii — Systems software</title>
 <rect x=".5" y=".5" width="899" height="275" rx="12" fill="#191c1e" stroke="#484b49"/>
 <text x="40" y="49" font-size="15" fill="#f3a16c" font-weight="600" letter-spacing="2">SYSTEMS SOFTWARE</text>
-<text x="36" y="139" font-size="84" fill="#f2efe6" font-weight="700" letter-spacing="-4">Yukii</text>
+<text x="36" y="139" font-size="84" fill="#f2efe6" font-weight="700" letter-spacing="-4">Yukii<tspan class="cursor" aria-hidden="true" dx="10" dy="-8" fill="#f3a16c">_</tspan></text>
 <text x="40" y="194" font-size="19" fill="#bdc1bc" font-weight="400" letter-spacing="0">Memory management and program execution</text>
 <text x="40" y="223" font-size="19" fill="#bdc1bc" font-weight="400" letter-spacing="0">on bare metal and in virtual machines.</text>
 <defs>
@@ -14,10 +14,12 @@
 <style>
 .signal{opacity:0;stroke-dasharray:12 110;stroke-dashoffset:14}
 @media (prefers-reduced-motion:no-preference){
+.cursor{animation:blink 1.1s steps(1,end) infinite}
 .die{animation:lift 8s ease-in-out infinite}
 .cache{animation:align 8s ease-in-out infinite}
 .signal{animation:route 8s linear infinite}
 }
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
 @keyframes lift{0%,12%,100%{transform:translateY(19px)}42%,72%{transform:translateY(-6px)}}
 @keyframes align{0%,12%,100%{transform:translateY(10px)}42%,72%{transform:translateY(0px)}}
 @keyframes route{0%,34%{opacity:0;stroke-dashoffset:14}36%{opacity:1}49%{opacity:1}52%,100%{opacity:0;stroke-dashoffset:-102}}

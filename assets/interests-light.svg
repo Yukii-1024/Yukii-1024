@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 94" width="900" height="94" role="img">
+<title>Operating systems and virtual machines</title>
+<rect x=".5" y=".5" width="899" height="93" rx="12" fill="#f8f7f2" stroke="#d5d6cc"/>
+<path d="M103 53v3l18 9.0 18 -9.0v-3" fill="#d4d7cc" stroke="#232822" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121 62.0v3" fill="none" stroke="#232822" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 53l18 -9.0 18 9.0 -18 9.0Z" fill="#f8f7f2" stroke="#232822" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 46v3l18 9.0 18 -9.0v-3" fill="#d4d7cc" stroke="#232822" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121 55.0v3" fill="none" stroke="#232822" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 46l18 -9.0 18 9.0 -18 9.0Z" fill="#f8f7f2" stroke="#232822" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 39v3l18 9.0 18 -9.0v-3" fill="#d4d7cc" stroke="#ae4e1f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121 48.0v3" fill="none" stroke="#ae4e1f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 39l18 -9.0 18 9.0 -18 9.0Z" fill="#f4d8bb" stroke="#ae4e1f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="158" y="55" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#232822" font-weight="600" letter-spacing="-0.6">Operating systems</text>
+<path d="M450 20v54" fill="none" stroke="#d5d6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M564 37v20l18 9.0 18 -9.0v-20" fill="#f4d8bb" stroke="#232822" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M582 46.0v20" fill="none" stroke="#232822" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M564 37l18 -9.0 18 9.0 -18 9.0Z" fill="#f8f7f2" stroke="#232822" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M573 33l18 9v20" fill="none" stroke="#ae4e1f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="619" y="55" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#232822" font-weight="600" letter-spacing="-0.6">Virtual machines</text>
+</svg>

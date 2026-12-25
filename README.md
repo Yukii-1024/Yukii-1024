@@ -12,4 +12,4 @@
   <img width="100%" src="assets/interests-light.svg" alt="Operating systems — Physical page allocation, address translation and memory protection. Virtual machines — Instruction decoding, register state and bytecode interpretation.">
 </picture>
 
-Recent work · [myebpf](https://github.com/Yukii-1024/myebpf) · [myls](https://github.com/Yukii-1024/myls)
+Recent work · [myebpf](https://github.com/Yukii-1024/myebpf) 
